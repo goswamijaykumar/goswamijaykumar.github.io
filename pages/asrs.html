@@ -4,27 +4,20 @@
 <head>
   <meta charset="utf-8">
   <title>Two-Stage Telescopic ASRS | Jay Goswami</title>
-  <meta name="description"
-    content="Mechanical architecture of a 360 kg Automated Storage and Retrieval System: a two-stage telescopic mast driven by a single motor through a rack and pinion, with 2:1 chain reeving, validated with FEA, tolerance analysis and DFM.">
+  <meta name="description" content="An Automated Storage and Retrieval System with 360 kg of rack capacity, handling about 10 kg per tote. I owned the mechanical architecture: a two-stage telescopic mast driven by one motor through a rack and pinion, with 2:1 chain reeving doubling the carriage travel.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <meta property="og:type" content="article">
   <meta property="og:title" content="Two-Stage Telescopic ASRS | Jay Goswami">
-  <meta property="og:description"
-    content="An Automated Storage and Retrieval System I built with PLC, HMI, IIoT and OPC UA.">
+  <meta property="og:description" content="An Automated Storage and Retrieval System with 360 kg of rack capacity, handling about 10 kg per tote. I owned the mechanical architecture: a two-stage telescopic mast driven by one motor through a rack and pinion, with 2:1 chain reeving doubling the carriage travel.">
   <meta property="og:image" content="https://www.jaygoswami.com/ASRS/Main%20view.jpeg">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="canonical" href="https://www.jaygoswami.com/pages/asrs.html">
-  <link rel="shortcut icon" type="image/x-icon"
-    href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
+  <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <script>(function(){try{var s=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',s||(window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../site.css">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LZH9WJWD8"></script>
   <script>
@@ -36,235 +29,83 @@
 </head>
 
 <body>
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="../index.html" class="logo"><span class="logo-dot"></span>Jay Goswami</a>
-      <div class="nav-links">
-        <a href="../index.html#work">Work</a>
-        <a href="mailto:goswami.j@northeastern.edu">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Toggle color theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <a href="../Jaykumar_Goswami_Resume.pdf" class="nav-cv">Download CV</a>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <div class="wrap project-page-hero">
-      <a href="../index.html#work" class="back-link"><span class="arrow">←</span> All work</a>
-      <div class="project-page-meta">
-        <span class="accent">[03]</span>
-        <span class="sep"></span>
-        <span>Mechanical Design · Warehouse Automation</span>
-        <span class="sep"></span>
-        <span>2024</span>
-        <span class="sep"></span>
-        <span>SMART MANUFACTURING LAB · BVM</span>
-      </div>
-      <h1 class="project-page-title">Two-Stage Telescopic <em>ASRS</em>.</h1>
-      <p class="project-page-summary">
-        An Automated Storage and Retrieval System built to industry standard. I owned the mechanical
-        architecture, centred on a <strong>two-stage telescopic mast</strong> driven by a single motor
-        through a rack and pinion, with <strong>2:1 chain reeving</strong> doubling the carriage travel.
-      </p>
-    </div>
-
+  <header class="site-header">
     <div class="wrap">
-      <div class="project-page-image">
-        <img src="../ASRS/ASRS_2.jpeg" alt="ASRS prototype">
-        <span class="corner tl"></span><span class="corner tr"></span>
-        <span class="corner bl"></span><span class="corner br"></span>
-      </div>
+      <a href="../index.html" class="site-name">Jay Goswami</a>
+      <nav class="site-nav">
+        <a href="../Jaykumar_Goswami_Resume.pdf">Resume</a>
+        <a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:goswamijaykumar3@gmail.com">Email</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="wrap">
-      <div class="specs-grid">
-        <div class="spec">
-          <div class="spec-label">Role</div>
-          <div class="spec-value">Mechanical architecture<br><span class="muted">Junior Research Fellow, BVM</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Lift</div>
-          <div class="spec-value">Two-stage telescopic<br><span class="muted">2:1 chain reeving</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Drive</div>
-          <div class="spec-value">Rack &amp; pinion<br><span class="muted">Single motor · linear guides</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Capacity</div>
-          <div class="spec-value">360 kg total<br><span class="muted">~10 kg per tote</span></div>
-        </div>
+  <main class="wrap">
+    <a class="back" href="../index.html">← All projects</a>
+
+    <section class="project-intro">
+      <div>
+        <h1>Two-Stage Telescopic ASRS</h1>
+        <p class="meta">Junior Research Fellow, BVM · 2024</p>
+        <p class="summary">An Automated Storage and Retrieval System with 360 kg of rack capacity, handling about 10 kg per tote. I owned the mechanical architecture: a two-stage telescopic mast driven by one motor through a rack and pinion, with 2:1 chain reeving doubling the carriage travel.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Mechanical architecture</dd></div>
+          <div><dt>Lift</dt><dd>Two-stage telescopic, 2:1 chain reeving</dd></div>
+          <div><dt>Drive</dt><dd>Rack and pinion, single motor</dd></div>
+          <div><dt>Capacity</dt><dd>360 kg total, about 10 kg per tote</dd></div>
+        </dl>
       </div>
-    </div>
+      <figure>
+        <img src="../ASRS/Main%20view.jpeg" alt="Two-stage telescopic ASRS, full CAD view">
+      </figure>
+    </section>
 
-    <div class="wrap section">
-      <div class="project-body">
-        <!-- To add a new section, duplicate one of the <section>...</section> blocks below. Available styles: h2 (with optional <em>), h3, p, ul, .callout, .award, .inline-image. -->
-        <section>
-          <h2>The <em>brief</em>.</h2>
-          <p>Build an Automated Storage and Retrieval System to industry standard, <strong>360 kg of total rack capacity</strong> handled roughly <strong>10 kg at a time</strong>: store a tote, retrieve it, index the rack, and do it repeatably. I owned the <strong>mechanical architecture</strong> from concept through analysis and production handoff. The interesting problem was not the frame or the controls. It was the lift.</p>
-          <div class="callout">// owned: mechanical architecture · lift mechanism · FEA · tolerance analysis · DFM</div>
-        </section>
-
-        <section>
-          <h2>The <em>lifting mechanism</em>.</h2>
-          <p>An ASRS lift has a constraint that makes it more interesting than it first appears: the mast has to reach the top of the rack, but it also has to <strong>fit under the ceiling when collapsed</strong>. A single-stage mast tall enough to reach the top shelf is too tall to park. That constraint is what forces a telescoping design.</p>
-
-          <h3>01 · Two-stage telescopic mast</h3>
-          <p>I designed the lift as a <strong>two-stage telescopic mast</strong>: a fixed outer column, a moving inner stage that rises out of it, and a carriage that rises out of the inner stage. Collapsed, the whole thing is roughly half its extended height. The stages ride on <strong>linear guides</strong> so the carriage stays square to the rack under an offset load, which matters because a tote sitting out on the forks is a cantilever, not a centred weight.</p>
-
-          <h3>02 · One motor, rack and pinion</h3>
-          <p>The drive is a <strong>linear geared rail</strong>: a rack running up the fixed column with a pinion on the moving stage, driven by a <strong>single motor</strong>. Rack and pinion gives positive engagement with no slip, which is what you want for position repeatability on a rack that has to index to a specific shelf. It also holds position against gravity better than a friction drive.</p>
-
-          <h3>03 · Chain reeving for the second stage</h3>
-          <p>Driving stage one is straightforward. The question is how the carriage gets up the inner stage without a second motor, and the answer is a chain.</p>
-          <p>A <strong>sprocket sits at the top of the moving inner stage</strong>. A chain passes over it with one end anchored to the fixed frame and the other to the carriage. When the pinion drives the inner stage up by some distance, the sprocket travels with it, and because one end of the chain is tied to ground, the chain pays the carriage up by that same distance <em>relative to the stage that is already moving</em>. The carriage therefore rises <strong>twice as far as the inner stage</strong>, from one motor, with both stages moving together throughout.</p>
-          <p>This is the same 2:1 reeving used in a forklift duplex mast, where a hydraulic cylinder drives the inner mast and the chain doubles the carriage travel. Here the cylinder is replaced by the rack and pinion.</p>
-          <div class="inline-image">
-            <img src="../ASRS/up_down.png" alt="Vertical lift travel of the two-stage telescopic mast" loading="lazy">
-          </div>
-
-          <h3>04 · Chain, not belt</h3>
-          <p>The carriage lifts roughly <strong>10 kg</strong> per tote, plus its own mass, hanging off the chain for the entire lift. A toothed belt would have worked on load alone, but chain won on the things that matter over a duty cycle:</p>
-          <ul>
-            <li><strong>Strength and margin.</strong> Chain takes the working load with far more headroom, and the failure mode is progressive wear rather than a sudden tooth shear.</li>
-            <li><strong>Creep under sustained load.</strong> A belt holding a suspended load stretches over time. A chain does not, so the carriage stays where the controller thinks it is.</li>
-            <li><strong>Positive engagement.</strong> Chain and sprocket cannot skip a tooth under shock, which is what a belt does exactly once before you stop trusting your position feedback.</li>
-          </ul>
-          <div class="callout">// two-stage telescopic mast · rack and pinion · 2:1 chain reeving · single motor</div>
-        </section>
-
-        <section>
-          <h2>Analysis &amp; <em>production handoff</em>.</h2>
-          <p>The design had to survive being manufactured, not just being modelled.</p>
-          <ul>
-            <li><strong>FEA</strong> on the structural members and the carriage, checking deflection under an offset load rather than only stress at the fixings.</li>
-            <li><strong>Tolerance analysis</strong> across the telescoping stages. This is where a telescopic mast is won or lost: stack up the guide clearances wrong and the mast either binds or rattles, and the fix is expensive once parts exist.</li>
-            <li><strong>DFM optimization</strong> for production handoff, working the design toward standard sections, available stock, and parts a shop can actually make.</li>
-          </ul>
-        </section>
-
-        <section>
-          <h2>Controls, <em>briefly</em>.</h2>
-          <p>I also built the control and monitoring layer: PLC and HMI logic in <strong>CodeSYS</strong>, an <strong>OPC UA</strong> pipeline through a gateway and I/O-link master, and <strong>Thingworx</strong> with <strong>Kepserver</strong> for IIoT reporting, so the system publishes its state to a smart manufacturing floor. The full store, retrieve and index cycle runs through it.</p>
-        </section>
-
-        <section>
-          <h2><em>Status</em>.</h2>
-          <p>Design complete and handed off; the build moved into manufacturing.</p>
-          <div class="callout">// status: design complete · manufacturing in progress</div>
-        </section>
+    <section class="split">
+      <div class="split-media">
+        <figure>
+          <img src="../ASRS/up_down.png" alt="Vertical travel of the telescopic mast" loading="lazy">
+        </figure>
       </div>
-    </div>
+      <div class="split-text">
+        <h2>Two-stage telescopic mast</h2>
+        <p>The mast has to reach the top shelf yet fit under the ceiling when collapsed, which forces a telescoping design. A fixed column, a moving inner stage and a carriage all ride on linear guides, so the carriage stays square under an offset tote load.</p>
+      </div>
+    </section>
+    <section class="split flip">
+      <div class="split-media">
+        <figure>
+          <img src="../ASRS/Slider.jpeg" alt="Carriage slider mechanism" loading="lazy">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>One motor, 2:1 chain reeving</h2>
+        <p>A rack on the fixed column and a pinion on the inner stage give positive, no-slip drive. A chain over a sprocket at the top of the inner stage, anchored to the frame, lifts the carriage twice as far as the stage moves. I chose chain over belt: no creep and no skipped teeth under a hanging load.</p>
+      </div>
+    </section>
+    <section class="split">
+      <div class="split-media">
+        <figure>
+          <img src="../ASRS/storage.png" alt="Storage rack layout" loading="lazy">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>Analysis and handoff</h2>
+        <p>FEA on the structure and carriage under offset load, tolerance analysis across the telescoping stages so the mast neither binds nor rattles, and DFM toward standard sections. The design was completed and handed off to manufacturing.</p>
+      </div>
+    </section>
 
-    <div class="wrap section" style="padding-top:0;">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Gallery</div>
-          <h2 class="section-title">Build <em>artifacts</em>.</h2>
-        </div>
-        <div class="section-meta">[ 06 frames ]</div>
-      </div>
-      <div class="gallery">
-        <div class="gallery-item">
-          <img src="../ASRS/Main view.jpeg" alt="ASRS main view" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../ASRS/storage.png" alt="Storage layout" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../ASRS/up_down.png" alt="Vertical motion CAD" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../ASRS/Slider.jpeg" alt="Slider mechanism" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../ASRS/slider.png" alt="Slider CAD" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../ASRS/slider_2.png" alt="Slider rail" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="wrap section">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Up Next</div>
-          <h2 class="section-title">Continue <em>browsing</em>.</h2>
-        </div>
-      </div>
-      <div class="up-next">
-        <a href="sm.html" class="up-next-card">
-          <img src="../SM/SM_72.jpeg" alt="Smart Manufacturing Kit" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Industrial Automation</div>
-            <div class="up-next-title">Smart Manufacturing Kit</div>
-          </div>
-        </a>
-        <a href="isro.html" class="up-next-card">
-          <img src="../isro/DT-2.jpeg" alt="ISRO Digital Twin" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Digital Twin · ISRO</div>
-            <div class="up-next-title">Thermo-Vacuum Chamber DT</div>
-          </div>
-        </a>
-        <a href="bio.html" class="up-next-card">
-          <img src="../Bio/Bio-4.jpeg" alt="Bio gripper" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Industrial Robotics</div>
-            <div class="up-next-title">Bio-Inspired Robot Gripper</div>
-          </div>
-        </a>
-      </div>
-    </div>
+    <nav class="next" aria-label="More projects">
+      <a href="exo.html">← Motorized Back Exoskeleton</a>
+      <a href="pros.html">Tendon-Driven Prosthetic Hand →</a>
+    </nav>
   </main>
 
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="wrap">
-      <h2 class="footer-cta">
-        Let's build <a href="mailto:goswami.j@northeastern.edu?subject=Hello!">something</a> together.
-      </h2>
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4>Elsewhere</h4>
-          <ul class="footer-links">
-            <li><a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-            <li><a href="mailto:goswami.j@northeastern.edu">goswami.j@northeastern.edu</a></li>
-            <li><a href="../Jaykumar_Goswami_Resume.pdf">Résumé (PDF) ↗</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>More Projects</h4>
-          <ul class="footer-links">
-            <li><a href="sm.html">Smart Manufacturing Kit</a></li>
-            <li><a href="printer.html">3D Printer Digital Twin</a></li>
-            <li><a href="isro.html">ISRO Digital Twin</a></li>
-            <li><a href="bio.html">Bio-Inspired Gripper</a></li>
-            <li><a href="pros.html">Prosthetic Hand</a></li>
-            <li><a href="ros.html">Janitorial Robot (ROS)</a></li>
-            <li><a href="biped.html">14 DoF Bi-Pedal Robot</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year"></span> Jay Goswami</span>
-        <span>Imagined by Jay Goswami · Coded with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude</a></span>
-      </div>
-      <div class="footer-build">
-        <span class="accent">●</span> CASE_STUDY: ASR-01 &nbsp; · &nbsp; STATUS: PUBLISHED &nbsp; · &nbsp; REV.A
-      </div>
+      <span>© 2026 Jay Goswami</span>
+      <a href="mailto:goswamijaykumar3@gmail.com">goswamijaykumar3@gmail.com</a>
     </div>
   </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="../theme.js"></script>
 </body>
 
 </html>

@@ -4,26 +4,20 @@
 <head>
   <meta charset="utf-8">
   <title>Digital Twin of 3D Printer | Jay Goswami</title>
-  <meta name="description"
-    content="A real-time Unity digital twin of a 3D printer I built with a Raspberry Pi 4, Flask, M114 G-code and C#.">
+  <meta name="description" content="A Unity digital twin that mirrors a working 3D printer in real time. A Raspberry Pi 4 streams M114 G-code positions through a Flask server, and a C# script in Unity moves the virtual printer to match.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <meta property="og:type" content="article">
   <meta property="og:title" content="Digital Twin of 3D Printer | Jay Goswami">
-  <meta property="og:description" content="A real-time digital twin of a 3D printer I built in Unity.">
-  <meta property="og:image" content="https://www.jaygoswami.com/printer/SS1.png">
+  <meta property="og:description" content="A Unity digital twin that mirrors a working 3D printer in real time. A Raspberry Pi 4 streams M114 G-code positions through a Flask server, and a C# script in Unity moves the virtual printer to match.">
+  <meta property="og:image" content="https://www.jaygoswami.com/thumbs/printer.jpg">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="canonical" href="https://www.jaygoswami.com/pages/printer.html">
-  <link rel="shortcut icon" type="image/x-icon"
-    href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
+  <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <script>(function(){try{var s=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',s||(window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../site.css">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LZH9WJWD8"></script>
   <script>
@@ -35,194 +29,72 @@
 </head>
 
 <body>
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="../index.html" class="logo"><span class="logo-dot"></span>Jay Goswami</a>
-      <div class="nav-links">
-        <a href="../index.html#work">Work</a>
-        <a href="mailto:goswami.j@northeastern.edu">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Toggle color theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <a href="../Jaykumar_Goswami_Resume.pdf" class="nav-cv">Download CV</a>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <div class="wrap project-page-hero">
-      <a href="../index.html#work" class="back-link"><span class="arrow">←</span> All work</a>
-      <div class="project-page-meta">
-        <span class="accent">[10]</span>
-        <span class="sep"></span>
-        <span>Digital Twin · Research</span>
-        <span class="sep"></span>
-        <span>2023</span>
-        <span class="sep"></span>
-        <span>UNITY × FLASK × RPI</span>
-      </div>
-      <h1 class="project-page-title">Unity-based <em>Digital Twin</em> for 3D printers.</h1>
-      <p class="project-page-summary">
-        A 3D model of a working printer that stays in sync in real time, driven by a Raspberry Pi 4,
-        a Flask server, M114 G-code streaming, and a custom C# visualizer in Unity.
-      </p>
-    </div>
-
+  <header class="site-header">
     <div class="wrap">
-      <div class="project-page-image">
-        <img src="../printer/SS1.png" alt="3D Printer Digital Twin">
-        <span class="corner tl"></span><span class="corner tr"></span>
-        <span class="corner bl"></span><span class="corner br"></span>
-      </div>
+      <a href="../index.html" class="site-name">Jay Goswami</a>
+      <nav class="site-nav">
+        <a href="../Jaykumar_Goswami_Resume.pdf">Resume</a>
+        <a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:goswamijaykumar3@gmail.com">Email</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="wrap">
-      <div class="specs-grid">
-        <div class="spec">
-          <div class="spec-label">Position</div>
-          <div class="spec-value">Researcher<br><span class="muted">Independent research</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Year</div>
-          <div class="spec-value">2023</div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Domain</div>
-          <div class="spec-value">Digital Twin<br><span class="muted">Additive manufacturing</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Stack</div>
-          <div class="spec-value">Unity · C#<br><span class="muted">Flask · Raspberry Pi 4B · M114</span></div>
-        </div>
-      </div>
-    </div>
+  <main class="wrap">
+    <a class="back" href="../index.html">← All projects</a>
 
-    <div class="wrap section">
-      <div class="project-body">
-        <!-- To add a new section, duplicate one of the <section>...</section> blocks below. Available styles: h2 (with optional <em>), h3, p, ul, .callout, .award, .inline-image. -->
-        <section>
-          <h2>The <em>brief</em>.</h2>
-          <p>This was a research project I called <strong>"Unity-Based Digital Twin for 3D Printers."</strong> The question was simple: can a digital twin track a 3D printer well enough to be useful? My goal was a Unity application that holds a live, synchronized model of a real printer.</p>
-          <p>I used a Raspberry Pi 4 and a Flask server on the local network to keep updating the printer's XYZ coordinates in its virtual copy. <strong>M114 G-code</strong> gave me the positional data, and a C# script in Unity drew it. The interesting problems were network latency and keeping the two sides in sync. The end result tracks the printer's motion closely enough to support remote monitoring, diagnosis, and eventually control.</p>
-        </section>
+    <section class="project-intro">
+      <div>
+        <h1>Digital Twin of 3D Printer</h1>
+        <p class="meta">Independent research · 2023</p>
+        <p class="summary">A Unity digital twin that mirrors a working 3D printer in real time. A Raspberry Pi 4 streams M114 G-code positions through a Flask server, and a C# script in Unity moves the virtual printer to match.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Independent research</dd></div>
+          <div><dt>Hardware</dt><dd>Raspberry Pi 4B</dd></div>
+          <div><dt>Pipeline</dt><dd>M114 G-code, Flask API</dd></div>
+          <div><dt>Stack</dt><dd>Unity, C#</dd></div>
+        </dl>
+      </div>
+      <figure>
+        <img src="../thumbs/printer.jpg" alt="Digital twin of a 3D printer">
+      </figure>
+    </section>
 
-        <section>
-          <h2><em>Methodology</em>.</h2>
-          <p>Getting accurate data in real time came down to two things: the Flask server moving data cleanly, and the right G-codes to read the printer's motion.</p>
-          <ul>
-            <li>I wrote two API endpoints, one for position and one for temperature, so the data arrived accurate and on time.</li>
-            <li>The Unity app was the front end, turning the live data into a real-time 3D model of the print.</li>
-            <li>I set up the Raspberry Pi 4B and got a stable connection to the printer.</li>
-            <li>A custom C# script wired the API endpoints into Unity so the virtual model updated as the printer moved.</li>
-          </ul>
-          <div class="callout">// pipeline: printer → M114 G-code → Flask API → Unity (C#) → 3D twin</div>
-        </section>
+    <section class="split">
+      <div class="split-media portrait">
+        <figure>
+          <img src="../printer/DT.png" alt="System diagram: printer, Raspberry Pi, local network and phone app" loading="lazy">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>Pipeline</h2>
+        <p>Two Flask endpoints serve position and temperature from the Raspberry Pi 4B, which holds a stable link to the printer. Network latency and keeping both sides in sync were the hard parts.</p>
+      </div>
+    </section>
+    <section class="split flip">
+      <div class="split-media">
+        <figure>
+          <img src="../printer/3D-V.gif" alt="Virtual printer following the real one" loading="lazy">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>Live twin</h2>
+        <p>The virtual printer tracks the real one closely enough for remote monitoring and diagnosis, and is a base for predictive maintenance later.</p>
+      </div>
+    </section>
 
-        <section>
-          <h2><em>Results</em>.</h2>
-          <p>I tested it hard, and the physical printer and its twin stayed lined up. The model tracked both the motion and the environment, which made it a usable tool for watching and controlling a print in real time.</p>
-          <p>That opens a door to <strong>predictive maintenance</strong> and <strong>process optimization</strong> in 3D printing. Next steps could add machine-learning models for prediction and extend the same approach to other machines, which is where this gets interesting for smart manufacturing.</p>
-        </section>
-      </div>
-    </div>
-
-    <div class="wrap section" style="padding-top:0;">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Gallery</div>
-          <h2 class="section-title">Build <em>artifacts</em>.</h2>
-        </div>
-      </div>
-      <div class="gallery gallery--2col">
-        <div class="gallery-item">
-          <img src="../printer/3D-8.jpeg" alt="3D printer rig" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../printer/DT.png" alt="Unity twin view" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../printer/SS.png" alt="Twin screenshot" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../printer/3D-V.gif" alt="Twin animation" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="wrap section">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Up Next</div>
-          <h2 class="section-title">Continue <em>browsing</em>.</h2>
-        </div>
-      </div>
-      <div class="up-next">
-        <a href="isro.html" class="up-next-card">
-          <img src="../isro/DT-2.jpeg" alt="ISRO Digital Twin" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Digital Twin · ISRO</div>
-            <div class="up-next-title">Thermo-Vacuum Chamber DT</div>
-          </div>
-        </a>
-        <a href="asrs.html" class="up-next-card">
-          <img src="../ASRS/Main view.jpeg" alt="ASRS" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Warehouse Automation</div>
-            <div class="up-next-title">Two-Stage Telescopic ASRS</div>
-          </div>
-        </a>
-        <a href="sm.html" class="up-next-card">
-          <img src="../SM/SM_72.jpeg" alt="SM Kit" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Industrial Automation</div>
-            <div class="up-next-title">Smart Manufacturing Kit</div>
-          </div>
-        </a>
-      </div>
-    </div>
+    <nav class="next" aria-label="More projects">
+      <a href="isro.html">← Digital Twin of Thermo-Vacuum Chamber</a>
+      <a href="exo.html">Motorized Back Exoskeleton →</a>
+    </nav>
   </main>
 
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="wrap">
-      <h2 class="footer-cta">
-        Let's build <a href="mailto:goswami.j@northeastern.edu?subject=Hello!">something</a> together.
-      </h2>
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4>Elsewhere</h4>
-          <ul class="footer-links">
-            <li><a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-            <li><a href="mailto:goswami.j@northeastern.edu">goswami.j@northeastern.edu</a></li>
-            <li><a href="../Jaykumar_Goswami_Resume.pdf">Résumé (PDF) ↗</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>More Projects</h4>
-          <ul class="footer-links">
-            <li><a href="asrs.html">Telescopic ASRS</a></li>
-            <li><a href="sm.html">Smart Manufacturing Kit</a></li>
-            <li><a href="isro.html">ISRO Digital Twin</a></li>
-            <li><a href="bio.html">Bio-Inspired Gripper</a></li>
-            <li><a href="pros.html">Prosthetic Hand</a></li>
-            <li><a href="ros.html">Janitorial Robot (ROS)</a></li>
-            <li><a href="biped.html">14 DoF Bi-Pedal Robot</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year"></span> Jay Goswami</span>
-        <span>Imagined by Jay Goswami · Coded with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude</a></span>
-      </div>
-      <div class="footer-build">
-        <span class="accent">●</span> CASE_STUDY: DT3-03 &nbsp; · &nbsp; STATUS: PUBLISHED &nbsp; · &nbsp; REV.A
-      </div>
+      <span>© 2026 Jay Goswami</span>
+      <a href="mailto:goswamijaykumar3@gmail.com">goswamijaykumar3@gmail.com</a>
     </div>
   </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="../theme.js"></script>
 </body>
 
 </html>

@@ -3,27 +3,21 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Navigation &amp; SLAM on an Autonomous Vehicle | Jay Goswami</title>
-  <meta name="description"
-    content="ROS2 navigation and SLAM on an autonomous vehicle. Custom C++/Python drivers, IMU/GPS sensor fusion via Extended Kalman Filter, and Fast-LIO SLAM tested on a custom Boston street dataset.">
+  <title>Navigation &amp; SLAM | Jay Goswami</title>
+  <meta name="description" content="Localization and mapping on an autonomous vehicle. I wrote custom ROS2 drivers in Python and C++, fused IMU and GPS with an Extended Kalman Filter, and validated Fast-LIO SLAM on a Boston street dataset I collected myself.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Navigation & SLAM on an Autonomous Vehicle | Jay Goswami">
-  <meta property="og:description" content="ROS2 drivers, EKF sensor fusion, and Fast-LIO SLAM on a custom Boston street dataset.">
-  <meta property="og:image" content="https://www.jaygoswami.com/Navigation/hero.svg">
+  <meta property="og:title" content="Navigation &amp; SLAM | Jay Goswami">
+  <meta property="og:description" content="Localization and mapping on an autonomous vehicle. I wrote custom ROS2 drivers in Python and C++, fused IMU and GPS with an Extended Kalman Filter, and validated Fast-LIO SLAM on a Boston street dataset I collected myself.">
+  <meta property="og:image" content="https://www.jaygoswami.com/Navigation/hero.jpeg">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="canonical" href="https://www.jaygoswami.com/pages/navigation.html">
-  <link rel="shortcut icon" type="image/x-icon"
-    href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
+  <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <script>(function(){try{var s=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',s||(window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../site.css">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LZH9WJWD8"></script>
   <script>
@@ -35,193 +29,72 @@
 </head>
 
 <body>
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="../index.html" class="logo"><span class="logo-dot"></span>Jay Goswami</a>
-      <div class="nav-links">
-        <a href="../index.html#work">Work</a>
-        <a href="mailto:goswami.j@northeastern.edu">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Toggle color theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <a href="../Jaykumar_Goswami_Resume.pdf" class="nav-cv">Download CV</a>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <div class="wrap project-page-hero">
-      <a href="../index.html#work" class="back-link"><span class="arrow">←</span> All work</a>
-      <div class="project-page-meta">
-        <span class="accent">[08]</span>
-        <span class="sep"></span>
-        <span>Autonomous Systems · Robotics</span>
-        <span class="sep"></span>
-        <span>2024</span>
-        <span class="sep"></span>
-        <span>BOSTON, MA</span>
-      </div>
-      <h1 class="project-page-title">Navigation &amp; <em>SLAM</em>.</h1>
-      <p class="project-page-summary">
-        Localization and mapping on an autonomous vehicle. Custom ROS2 drivers,
-        <strong>IMU/GPS sensor fusion</strong> via an Extended Kalman Filter, and
-        <strong>Fast-LIO SLAM</strong> tested on a Boston street dataset I collected myself.
-      </p>
-    </div>
-
+  <header class="site-header">
     <div class="wrap">
-      <!-- HERO IMAGE: replace ../Navigation/hero.svg with a point-cloud / RViz / vehicle photo -->
-      <div class="project-page-image">
-        <img src="../Navigation/hero.jpeg" alt="3D point-cloud map from SLAM">
-        <span class="corner tl"></span><span class="corner tr"></span>
-        <span class="corner bl"></span><span class="corner br"></span>
-      </div>
+      <a href="../index.html" class="site-name">Jay Goswami</a>
+      <nav class="site-nav">
+        <a href="../Jaykumar_Goswami_Resume.pdf">Resume</a>
+        <a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:goswamijaykumar3@gmail.com">Email</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="wrap">
-      <div class="specs-grid">
-        <div class="spec">
-          <div class="spec-label">Year</div>
-          <div class="spec-value">2024<br><span class="muted">Sep to Dec</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Domain</div>
-          <div class="spec-value">Autonomy / SLAM<br><span class="muted">Localization &amp; mapping</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Sensors</div>
-          <div class="spec-value">LiDAR · IMU · GPS<br><span class="muted">Sensor fusion</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Stack</div>
-          <div class="spec-value">ROS2 · C++ · Python<br><span class="muted">EKF · Fast-LIO</span></div>
-        </div>
-      </div>
-    </div>
+  <main class="wrap">
+    <a class="back" href="../index.html">← All projects</a>
 
-    <div class="wrap section">
-      <div class="project-body">
-        <section>
-          <h2>The <em>brief</em>.</h2>
-          <p>The goal was to push localization accuracy on an autonomous vehicle by combining classical state estimation with LiDAR-inertial SLAM, then test it on real data instead of a clean simulation. I built the sensor drivers, the fusion pipeline, and the evaluation against a Boston dataset I collected myself.</p>
-          <div class="callout">// stack: ROS2 · C++/Python drivers · EKF sensor fusion · Fast-LIO SLAM</div>
-        </section>
+    <section class="project-intro">
+      <div>
+        <h1>Navigation &amp; SLAM</h1>
+        <p class="meta">Autonomy and SLAM · 2024</p>
+        <p class="summary">Localization and mapping on an autonomous vehicle. I wrote custom ROS2 drivers in Python and C++, fused IMU and GPS with an Extended Kalman Filter, and validated Fast-LIO SLAM on a Boston street dataset I collected myself.</p>
+        <dl class="facts">
+          <div><dt>Sensors</dt><dd>LiDAR, IMU, GPS</dd></div>
+          <div><dt>Fusion</dt><dd>Extended Kalman Filter</dd></div>
+          <div><dt>SLAM</dt><dd>Fast-LIO with loop closure</dd></div>
+          <div><dt>Stack</dt><dd>ROS2, C++, Python</dd></div>
+        </dl>
+      </div>
+      <figure>
+        <img src="../Navigation/hero.jpeg" alt="Autonomous vehicle used for the dataset">
+      </figure>
+    </section>
 
-        <section>
-          <h2>Drivers &amp; <em>sensor fusion</em>.</h2>
-          <p>I implemented custom <strong>Python and C++ ROS2 drivers</strong> for the vehicle and fused <strong>IMU and GPS</strong> through an <strong>Extended Kalman Filter</strong> with dead reckoning, improving localization accuracy and resilience where individual sensors drift or drop out.</p>
-          <ul>
-            <li>Custom ROS2 driver layer in both Python and C++.</li>
-            <li>IMU/GPS fusion via Extended Kalman Filter for smoother, more accurate state estimates.</li>
-            <li>Dead-reckoning fallback to bridge GPS gaps and reduce drift.</li>
-          </ul>
-        </section>
+    <section class="split">
+      <div class="split-media">
+        <figure>
+          <img src="../Navigation/g2.jpg" alt="GPS path of the Boston route overlaid on a map" loading="lazy">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>Drivers and sensor fusion</h2>
+        <p>Custom ROS2 drivers feed an EKF that fuses IMU and GPS, with dead reckoning to bridge GPS gaps and reduce drift where a single sensor would fail.</p>
+      </div>
+    </section>
+    <section class="split flip">
+      <div class="split-media">
+        <figure>
+          <img src="../Navigation/g1.jpg" alt="3D point-cloud map from Fast-LIO" loading="lazy">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>SLAM and mapping</h2>
+        <p>Fast-LIO with loop closure on real Boston streets, with moving traffic and GPS-degraded blocks, produced a 3D point-cloud map used to benchmark the fused estimate.</p>
+      </div>
+    </section>
 
-        <section>
-          <h2><em>SLAM</em> &amp; mapping.</h2>
-          <p>I validated <strong>Fast-LIO</strong> with loop closure on a custom-collected <strong>Boston street dataset</strong>, generating a high-fidelity <strong>3D point-cloud map</strong> used to benchmark localization accuracy against the fused estimate.</p>
-          <ul>
-            <li>LiDAR-inertial odometry (Fast-LIO) with loop closure on real street data.</li>
-            <li>A Boston dataset I collected myself, with all the real-world noise, moving objects, and GPS-degraded streets you would expect.</li>
-            <li>High-fidelity 3D point-cloud map as the benchmark reference.</li>
-          </ul>
-          <div class="award">▣ Outcome: benchmarked localization accuracy on a real-world Boston street dataset</div>
-        </section>
-      </div>
-    </div>
-
-    <div class="wrap section" style="padding-top:0;">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Gallery</div>
-          <h2 class="section-title">Maps &amp; <em>runs</em>.</h2>
-        </div>
-        <div class="section-meta">[ ADD PHOTOS ]</div>
-      </div>
-      <div class="gallery gallery--2col">
-        <div class="gallery-item feature">
-          <img src="../Navigation/g1.jpg" alt="3D point cloud map" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../Navigation/g2.jpg" alt="RViz EKF localization" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../Navigation/hero.jpeg" alt="Autonomous vehicle" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="wrap section">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Up Next</div>
-          <h2 class="section-title">Continue <em>browsing</em>.</h2>
-        </div>
-      </div>
-      <div class="up-next">
-        <a href="breaking.html" class="up-next-card">
-          <img src="../Breaking/breaking.jpeg" alt="Breaking Inc biotech instrumentation" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Mechatronics · Biotech</div>
-            <div class="up-next-title">Biotech Instrumentation</div>
-          </div>
-        </a>
-        <a href="biped.html" class="up-next-card">
-          <img src="../Biped/b2.jpeg" alt="Bi-Pedal robot" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Humanoid Research</div>
-            <div class="up-next-title">14 DoF Bi-Pedal Robot</div>
-          </div>
-        </a>
-        <a href="ros.html" class="up-next-card">
-          <img src="../ros/J-1.PNG" alt="Janitorial robot" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Autonomous Robots</div>
-            <div class="up-next-title">Janitorial Robot (ROS)</div>
-          </div>
-        </a>
-      </div>
-    </div>
+    <nav class="next" aria-label="More projects">
+      <a href="sm.html">← Smart Manufacturing Kit</a>
+      <a href="isro.html">Digital Twin of Thermo-Vacuum Chamber →</a>
+    </nav>
   </main>
 
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="wrap">
-      <h2 class="footer-cta">
-        Let's build <a href="mailto:goswami.j@northeastern.edu?subject=Hello!">something</a> together.
-      </h2>
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4>Elsewhere</h4>
-          <ul class="footer-links">
-            <li><a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-            <li><a href="mailto:goswami.j@northeastern.edu">goswami.j@northeastern.edu</a></li>
-            <li><a href="../Jaykumar_Goswami_Resume.pdf">Résumé (PDF) ↗</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>More Projects</h4>
-          <ul class="footer-links">
-            <li><a href="breaking.html">Biotech Instrumentation</a></li>
-            <li><a href="biped.html">14 DoF Bi-Pedal Robot</a></li>
-            <li><a href="ros.html">Janitorial Robot (ROS)</a></li>
-            <li><a href="pros.html">Prosthetic Hand</a></li>
-            <li><a href="asrs.html">Telescopic ASRS</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year"></span> Jay Goswami</span>
-        <span>Imagined by Jay Goswami · Coded with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude</a></span>
-      </div>
-      <div class="footer-build">
-        <span class="accent">●</span> CASE_STUDY: NAV-10 &nbsp; · &nbsp; STATUS: PUBLISHED &nbsp; · &nbsp; REV.A
-      </div>
+      <span>© 2026 Jay Goswami</span>
+      <a href="mailto:goswamijaykumar3@gmail.com">goswamijaykumar3@gmail.com</a>
     </div>
   </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="../theme.js"></script>
 </body>
 
 </html>

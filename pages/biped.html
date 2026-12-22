@@ -4,26 +4,20 @@
 <head>
   <meta charset="utf-8">
   <title>14 DoF Bi-Pedal Robot | Jay Goswami</title>
-  <meta name="description"
-    content="Electronics for a 14 DoF bipedal robot: custom PCB taken from schematic capture through board layout and bring-up, DC motor and encoder integration across every joint, wiring harness layout, and distributed I²C control.">
+  <meta name="description" content="A 14-degree-of-freedom biped built to reproduce human walking. I owned the electronics: a custom PCB taken from schematic to bring-up, DC motor and encoder selection at every joint, and the wiring harness. The mechanical structure was not my work.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <meta property="og:type" content="article">
   <meta property="og:title" content="14 DoF Bi-Pedal Robot | Jay Goswami">
-  <meta property="og:description" content="Humanoid research: a 14 DoF biped robot with custom PCBs and I²C.">
+  <meta property="og:description" content="A 14-degree-of-freedom biped built to reproduce human walking. I owned the electronics: a custom PCB taken from schematic to bring-up, DC motor and encoder selection at every joint, and the wiring harness. The mechanical structure was not my work.">
   <meta property="og:image" content="https://www.jaygoswami.com/Biped/b2.jpeg">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="canonical" href="https://www.jaygoswami.com/pages/biped.html">
-  <link rel="shortcut icon" type="image/x-icon"
-    href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
+  <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/?size=100&id=4m1WFHgjx88b&format=png&color=000000">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <script>(function(){try{var s=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',s||(window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../site.css">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LZH9WJWD8"></script>
   <script>
@@ -35,205 +29,86 @@
 </head>
 
 <body>
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="../index.html" class="logo"><span class="logo-dot"></span>Jay Goswami</a>
-      <div class="nav-links">
-        <a href="../index.html#work">Work</a>
-        <a href="mailto:goswami.j@northeastern.edu">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Toggle color theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <a href="../Jaykumar_Goswami_Resume.pdf" class="nav-cv">Download CV</a>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <div class="wrap project-page-hero">
-      <a href="../index.html#work" class="back-link"><span class="arrow">←</span> All work</a>
-      <div class="project-page-meta">
-        <span class="accent">[02]</span>
-        <span class="sep"></span>
-        <span>Electronics &amp; Embedded · Humanoid Robotics</span>
-        <span class="sep"></span>
-        <span>2022</span>
-        <span class="sep"></span>
-        <span>RESEARCH ASSISTANT · BVM</span>
-      </div>
-      <h1 class="project-page-title">14 DoF <em>Bi-Pedal</em> Robot.</h1>
-      <p class="project-page-summary">
-        A 14-degree-of-freedom biped built to reproduce human walking patterns. I designed the
-        <strong>custom PCB</strong> that drives it, selected and integrated the encoder-equipped DC motors
-        at every joint, and laid out the wiring harness for a machine that never stops moving.
-      </p>
-    </div>
-
+  <header class="site-header">
     <div class="wrap">
-      <div class="project-page-image">
-        <img src="../Biped/b2.jpeg" alt="Bi-Pedal robot">
-        <span class="corner tl"></span><span class="corner tr"></span>
-        <span class="corner bl"></span><span class="corner br"></span>
-      </div>
+      <a href="../index.html" class="site-name">Jay Goswami</a>
+      <nav class="site-nav">
+        <a href="../Jaykumar_Goswami_Resume.pdf">Resume</a>
+        <a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:goswamijaykumar3@gmail.com">Email</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="wrap">
-      <div class="specs-grid">
-        <div class="spec">
-          <div class="spec-label">Role</div>
-          <div class="spec-value">Electronics &amp; PCB<br><span class="muted">Research Assistant, BVM</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Scope</div>
-          <div class="spec-value">Schematic → bring-up<br><span class="muted">Full design cycle</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Joints</div>
-          <div class="spec-value">14 DoF<br><span class="muted">DC motors + encoders</span></div>
-        </div>
-        <div class="spec">
-          <div class="spec-label">Architecture</div>
-          <div class="spec-value">Distributed I²C<br><span class="muted">Multi-controller</span></div>
-        </div>
+  <main class="wrap">
+    <a class="back" href="../index.html">← All projects</a>
+
+    <section class="project-intro">
+      <div>
+        <h1>14 DoF Bi-Pedal Robot</h1>
+        <p class="meta">Research Assistant, BVM · 2022</p>
+        <p class="summary">A 14-degree-of-freedom biped built to reproduce human walking. I owned the electronics: a custom PCB taken from schematic to bring-up, DC motor and encoder selection at every joint, and the wiring harness. The mechanical structure was not my work.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Electronics and PCB</dd></div>
+          <div><dt>Scope</dt><dd>Schematic to bring-up</dd></div>
+          <div><dt>Joints</dt><dd>14 DoF, DC motors with encoders</dd></div>
+          <div><dt>Architecture</dt><dd>Distributed I²C</dd></div>
+        </dl>
       </div>
-    </div>
+      <figure>
+        <img src="../Biped/b2.jpeg" alt="14 DoF bipedal robot electronics">
+      </figure>
+    </section>
 
-    <div class="wrap section">
-      <div class="project-body">
-        <!-- To add a new section, duplicate one of the <section>...</section> blocks below. Available styles: h2 (with optional <em>), h3, p, ul, .callout, .award, .inline-image. -->
-        <section>
-          <h2>The <em>brief</em>.</h2>
-          <p>A <strong>14-degree-of-freedom biped</strong> built to reproduce human walking patterns. I owned the electronics: the custom PCB that drives it, the motor and encoder selection across every joint, and the wiring that has to survive a machine that moves.</p>
-          <p>The mechanical structure was someone else's work. Mine was everything that makes fourteen joints actually controllable from one board.</p>
-          <div class="callout">// owned: PCB design · motor &amp; encoder selection · harness layout · bring-up</div>
-        </section>
-
-        <section>
-          <h2>Driving fourteen <em>joints</em>.</h2>
-          <p>I designed a <strong>custom PCB</strong> for the robot and took it through the full cycle: <strong>schematic capture, board layout, fabrication, and physical bring-up</strong>. Bring-up is the part that teaches you things. A board that is correct on paper still has to be probed, powered in stages, and argued with before it drives anything.</p>
-          <p>I selected and integrated <strong>DC motors with encoders at each joint</strong>. Fourteen joints means fourteen motor drivers and fourteen encoder channels, and the board has to supply current to all of them without the switching noise from the motor side corrupting the encoder counts on the signal side.</p>
-          <ul>
-            <li>Full design cycle owned end to end, schematic through bring-up.</li>
-            <li>Motor and encoder selection matched to the torque and resolution each joint needed.</li>
-            <li>Power and signal separation so encoder feedback stays trustworthy under load.</li>
-          </ul>
-        </section>
-
-        <section>
-          <h2>Wiring a machine that <em>moves</em>.</h2>
-          <p>I designed the <strong>wire routing and harness layout</strong>, which on a walking robot is a real constraint rather than an afterthought. Every cable crossing a joint flexes each time that joint moves, and a biped does that continuously. Route it badly and the failure is not immediate, it is a conductor that work-hardens and opens up three weeks later during a demo.</p>
-          <ul>
-            <li>Harness routed so cables cross joints at low-flex paths rather than the outside of the bend.</li>
-            <li>Strain relief at every connector, because the connector is where a moving harness fails first.</li>
-            <li>Runs bundled and constrained so nothing snags on the structure through the gait cycle.</li>
-          </ul>
-        </section>
-
-        <section>
-          <h2>Distributed control over <em>I²C</em>.</h2>
-          <p>Fourteen joints are more than one controller handles comfortably, so control is distributed across multiple microcontrollers talking over <strong>I²C</strong>. That keeps the wiring to two shared lines instead of a dedicated bus per controller, at the cost of having to be careful about addressing, pull-ups, and bus length as the robot grew.</p>
-          <div class="callout">// 14 DoF · distributed I²C controllers · encoder feedback at every joint</div>
-        </section>
-      </div>
-    </div>
-
-    <div class="wrap section" style="padding-top:0;">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Gallery</div>
-          <h2 class="section-title">Build <em>artifacts</em>.</h2>
-        </div>
-      </div>
-      <div class="gallery gallery--2col">
-        <div class="gallery-item">
+    <section class="split">
+      <div class="split-media pair">
+        <figure>
           <img src="../Biped/biped-1.jpeg" alt="Biped assembly" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
+        </figure>
+        <figure>
           <img src="../Biped/b4.jpeg" alt="Biped joint" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
-          <img src="../Biped/biped-3.jpeg" alt="Biped structure" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
-        <div class="gallery-item">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>Driving fourteen joints</h2>
+        <p>Fourteen joints means fourteen motor drivers and fourteen encoder channels on one board. I separated power and signal so motor switching noise does not corrupt the encoder counts.</p>
+      </div>
+    </section>
+    <section class="split flip">
+      <div class="split-media">
+        <figure>
+          <img src="../Biped/biped-3.jpeg" alt="Biped wiring and structure" loading="lazy">
+        </figure>
+      </div>
+      <div class="split-text">
+        <h2>Wiring a machine that moves</h2>
+        <p>Every cable that crosses a joint flexes on every step. The harness crosses joints on low-flex paths, with strain relief at every connector and bundled runs so nothing snags through the gait.</p>
+      </div>
+    </section>
+    <section class="split">
+      <div class="split-media">
+        <figure>
           <img src="../Biped/biped.jpeg" alt="Biped full view" loading="lazy">
-          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        </div>
+        </figure>
       </div>
-    </div>
+      <div class="split-text">
+        <h2>Distributed control over I²C</h2>
+        <p>Control is split across several microcontrollers on a shared I²C bus. That keeps the wiring to two lines, at the cost of careful addressing, pull-ups and bus length.</p>
+      </div>
+    </section>
 
-    <div class="wrap section">
-      <div class="section-header">
-        <div>
-          <div class="section-eyebrow">Up Next</div>
-          <h2 class="section-title">Continue <em>browsing</em>.</h2>
-        </div>
-      </div>
-      <div class="up-next">
-        <a href="ros.html" class="up-next-card">
-          <img src="../ros/J-1.PNG" alt="Janitorial robot" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Autonomous Robots</div>
-            <div class="up-next-title">Janitorial Robot (ROS)</div>
-          </div>
-        </a>
-        <a href="pros.html" class="up-next-card">
-          <img src="../Prosthetics/Pro-1.jpeg" alt="Prosthetic limb" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Assistive Robotics</div>
-            <div class="up-next-title">Tendon-Driven Prosthetic Hand</div>
-          </div>
-        </a>
-        <a href="bio.html" class="up-next-card">
-          <img src="../Bio/Bio-4.jpeg" alt="Bio gripper" loading="lazy">
-          <div class="up-next-info">
-            <div class="up-next-cat">Industrial Robotics</div>
-            <div class="up-next-title">Bio-Inspired Robot Gripper</div>
-          </div>
-        </a>
-      </div>
-    </div>
+    <nav class="next" aria-label="More projects">
+      <a href="bio.html">← Bio-Inspired Robot Gripper</a>
+      <a href="breaking.html">Biotech Instrumentation @ Breaking Inc. →</a>
+    </nav>
   </main>
 
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="wrap">
-      <h2 class="footer-cta">
-        Let's build <a href="mailto:goswami.j@northeastern.edu?subject=Hello!">something</a> together.
-      </h2>
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4>Elsewhere</h4>
-          <ul class="footer-links">
-            <li><a href="https://www.linkedin.com/in/goswamijay/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-            <li><a href="mailto:goswami.j@northeastern.edu">goswami.j@northeastern.edu</a></li>
-            <li><a href="../Jaykumar_Goswami_Resume.pdf">Résumé (PDF) ↗</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>More Projects</h4>
-          <ul class="footer-links">
-            <li><a href="asrs.html">Telescopic ASRS</a></li>
-            <li><a href="sm.html">Smart Manufacturing Kit</a></li>
-            <li><a href="printer.html">3D Printer Digital Twin</a></li>
-            <li><a href="isro.html">ISRO Digital Twin</a></li>
-            <li><a href="bio.html">Bio-Inspired Gripper</a></li>
-            <li><a href="pros.html">Prosthetic Hand</a></li>
-            <li><a href="ros.html">Janitorial Robot (ROS)</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year"></span> Jay Goswami</span>
-        <span>Imagined by Jay Goswami · Coded with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude</a></span>
-      </div>
-      <div class="footer-build">
-        <span class="accent">●</span> CASE_STUDY: BPD-08 &nbsp; · &nbsp; STATUS: PUBLISHED &nbsp; · &nbsp; REV.A
-      </div>
+      <span>© 2026 Jay Goswami</span>
+      <a href="mailto:goswamijaykumar3@gmail.com">goswamijaykumar3@gmail.com</a>
     </div>
   </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="../theme.js"></script>
 </body>
 
 </html>
